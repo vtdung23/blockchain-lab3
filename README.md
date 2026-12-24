@@ -19,12 +19,12 @@ All contracts are verified on Etherscan.
 
 | # | Challenge | Live app (Vercel) | Contract (Etherscan) |
 |---|-----------|-------------------|----------------------|
-| 0 | Tokenization | [lab3-tokenization.vercel.app](https://lab3-tokenization.vercel.app) | [`YourCollectible`](https://sepolia.etherscan.io/address/0x5f88ca4ea6fcf5e7d72e0dccfe3bcac1d9a46aa3) |
-| 1 | Crowdfunding | [lab3-crowdfunding.vercel.app](https://lab3-crowdfunding.vercel.app) | [`CrowdFund`](https://sepolia.etherscan.io/address/0xdc3335469cd957be2d33b30a8612eb04dbe50088) |
-| 2 | Token Vendor | [lab3-token-vendor.vercel.app](https://lab3-token-vendor.vercel.app) | [`Vendor`](https://sepolia.etherscan.io/address/0xe641084aefa7b825419d80ebc2b8243a8fe1a549) |
-| 3 | Dice Game | [lab3-dice-game.vercel.app](https://lab3-dice-game.vercel.app) | [`RiggedRoll`](https://sepolia.etherscan.io/address/0x531d097c2de5ddf9dba1ab3a3b9de60a77e3bc03) |
-| 4 | DEX | [lab3-dex.vercel.app](https://lab3-dex.vercel.app) | [`DEX`](https://sepolia.etherscan.io/address/0x858dbf2dffd5580197a56b444eab4c75339a2d72) |
-| 5 | Oracles | [lab3-oracles.vercel.app](https://lab3-oracles.vercel.app) | [`WhitelistOracle`](https://sepolia.etherscan.io/address/0xee9d215049a11194aa9ab6351fdddbe7346ae942), [`StakingOracle`](https://sepolia.etherscan.io/address/0x959907c40208c21ffac5620d6aaf17b90c4ba6ab), [`OptimisticOracle`](https://sepolia.etherscan.io/address/0x7805f529793c2f2a991fa200c36b775f48542b2c) |
+| 0 | Tokenization | [23127354-tokenization.vercel.app](https://23127354-tokenization.vercel.app) | [`YourCollectible`](https://sepolia.etherscan.io/address/0x766771b30735c0397bff712af76bb14de6b99b37) |
+| 1 | Crowdfunding | [23127354-crowdfunding.vercel.app](https://23127354-crowdfunding.vercel.app) | [`CrowdFund`](https://sepolia.etherscan.io/address/0x082556a7cdc70bb69e107789e5deb33fd38283a0) |
+| 2 | Token Vendor | [23127354-token-vendor.vercel.app](https://23127354-token-vendor.vercel.app) | [`Vendor`](https://sepolia.etherscan.io/address/0x40f989245a7c1caae2ee697547317c371aa1b1a1) |
+| 3 | Dice Game | [23127354-dice-game.vercel.app](https://23127354-dice-game.vercel.app) | [`RiggedRoll`](https://sepolia.etherscan.io/address/0x547ab0a71956271d3841693e3786dd6943d5c2ae) |
+| 4 | DEX | [23127354-dex.vercel.app](https://23127354-dex.vercel.app) | [`DEX`](https://sepolia.etherscan.io/address/0x49b8b69e72df863742fd31b86b21c6f1434d4edc) |
+| 5 | Oracles | [23127354-oracles.vercel.app](https://23127354-oracles.vercel.app) | [`WhitelistOracle`](https://sepolia.etherscan.io/address/0xa84093dd0ed126dd011e4f632898d52cf8585ce3), [`StakingOracle`](https://sepolia.etherscan.io/address/0xf0234287589b0343ba11a14bbc3c1b35b8069b07), [`OptimisticOracle`](https://sepolia.etherscan.io/address/0x5a5e503cbd11d1fd97d6edd4d874df732006da13) |
 
 ## What was implemented
 
